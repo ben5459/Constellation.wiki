@@ -1,12 +1,16 @@
 Welcome to the Constellation wiki!
 
 I've never tried using a github wiki before, let's see how this goes.....
-
+## Background:
+[Background Information](https://github.com/ben5459/Constellation/wiki/Background-Information)
+[Cost Analysis](https://github.com/ben5459/Constellation/wiki/Cost-Analysis)
 
 ## Before you start:
 [Prerequired Competencies](https://github.com/ben5459/Constellation/wiki/Prerequired-Competencies)
 
 [Setting Expectations](https://github.com/ben5459/Constellation/wiki/Setting-Expectations)
+
+[Current Specifications](https://github.com/ben5459/Constellation/wiki/Current-Specifications)
 
 [Early Decisions](https://github.com/ben5459/Constellation/wiki/Early-Decisions)
 
@@ -19,6 +23,18 @@ I've never tried using a github wiki before, let's see how this goes.....
 [Sourcing](https://github.com/ben5459/Constellation/wiki/Sourcing)
 
 ## Building:
+### Frame
+<details><summary>CLICK ME</summary>
+<p>
+
+#### BOM:
+
+#### Assembly:
+- Hardware
+- Electronics
+</p>
+</details>
+
 ### ATC 
 <details><summary>CLICK ME</summary>
 <p>
@@ -32,17 +48,6 @@ I've never tried using a github wiki before, let's see how this goes.....
 </p>
 </details>
 
-### Frame
-<details><summary>CLICK ME</summary>
-<p>
-
-#### BOM:
-
-#### Assembly:
-- Hardware
-- Electronics
-</p>
-</details>
 
 ### Toolhead:
 <details><summary>CLICK ME</summary>
