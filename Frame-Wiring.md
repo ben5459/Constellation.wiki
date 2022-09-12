@@ -8,7 +8,7 @@ Product Number: Duet 3 Tool Distribution Board revision 0.5
 4. CAN1_H Yellow
 Power Out +
 Power Out - 
-![image](https://user-images.githubusercontent.com/104525636/185455307-aa0ef24e-aa17-407a-a662-14d780cde505.png)
+![image](https://user-images.githubusercontent.com/104525636/189743885-d4e560ac-10b0-4244-9671-256f89db485d.png)
 
 
 
@@ -26,7 +26,7 @@ CAN pinout
 
 * Connect shield to pin 4
 
-![image](https://user-images.githubusercontent.com/104525636/185455522-88e10a0c-48d8-4ba6-9482-053f91a209b3.png)
+![image](https://user-images.githubusercontent.com/104525636/189743928-cd295e83-c880-47f8-b0a6-803cce162f24.png)
 
 
 ## Toolhead Wiring:
@@ -34,4 +34,4 @@ CAN pinout
 One 36mm stepper motor can provide enough for 5x heads.
 
 
-![image](https://user-images.githubusercontent.com/104525636/185957880-05cc142f-2e0d-4637-8527-7e5994776683.png)
+![image](https://user-images.githubusercontent.com/104525636/189743940-e933ccfa-2e7f-44b2-9e86-dc5ae6089e34.png)
