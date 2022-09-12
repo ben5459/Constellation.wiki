@@ -2,7 +2,9 @@
 ## Here are some considerations to take into account. 
 
 Maximum Active Tools: How many tools do you need to be installed at a given time? (how many will be used on in a single print)
+
 Tool Size: Consider your chosen tools width x height x depth
+
 Frame Size: Consider the internal dimensions of your chosen frame size 
 
 Confirm: build approach + frame size + tool size*number of tools= Maximum Active Tools 
