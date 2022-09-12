@@ -14,7 +14,7 @@ Confirm: build approach + frame size + tool size*number of tools= Maximum Active
 #### Extrusion:
 * Part Filament  
 * Support Filament 
-* Abraisive Filament 
+* Abrasive Filament 
 * Flexible Filament 
 * High Temperature Filament 
 
@@ -22,6 +22,12 @@ Confirm: build approach + frame size + tool size*number of tools= Maximum Active
 * Milling
 * Laser
 * Paste
+* Inspection (Camera or Digital Microscope)
+* Pick and Place toolhead (insertion of bearings or components)
+* Drag Knife 
+* Inkjet 
+* Pen
+* Lab Devices
 * etc
 
 
