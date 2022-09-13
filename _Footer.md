@@ -1,0 +1,1 @@
+Vendors are listed alphabetically by region (not by preference). 
