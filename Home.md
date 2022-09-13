@@ -1,6 +1,7 @@
 Welcome to the Constellation wiki!
 
 I've never tried using a github wiki before, let's see how this goes.....
+
 ## Background:
 [Background Information](https://github.com/ben5459/Constellation/wiki/Background-Information)
 
@@ -24,6 +25,7 @@ I've never tried using a github wiki before, let's see how this goes.....
 
 ## Sourcing 
 [Sourcing](https://github.com/ben5459/Constellation/wiki/Sourcing)
+[BOM](https://github.com/ben5459/Constellation/wiki/BOM)
 
 ## Building:
 ### Frame
@@ -35,6 +37,7 @@ I've never tried using a github wiki before, let's see how this goes.....
 #### Assembly:
 - Hardware
 - Electronics
+[Frame Wiring](https://github.com/ben5459/Constellation/wiki/Frame-Wiring)
 </p>
 </details>
 
@@ -74,18 +77,24 @@ I've never tried using a github wiki before, let's see how this goes.....
 
 [System Configuration](https://github.com/ben5459/Constellation/wiki/System-Configuration)
 
+[CAN Bus Configuration](https://github.com/ben5459/Constellation/wiki/CAN-Bus-Configuration)
+
 ## Calibration:
 [Calibration](https://github.com/ben5459/Constellation/wiki/Calibration)
 
 ## Slicer:
-[Slicer Setup](https://github.com/ben5459/Constellation/wiki/Slicer-Setup)
+[SuperSlicer Setup](https://github.com/ben5459/Constellation/wiki/SuperSlicer-Setup)
 
 ## Printing:
 [First Prints](https://github.com/ben5459/Constellation/wiki/First-Prints)
 
 ## Support:
+[Frequently Asked Questions](https://github.com/ben5459/Constellation/wiki/Frequently-Asked-Questions)
+
 [Troubleshooting](https://github.com/ben5459/Constellation/wiki/Troubleshooting)
 
 [Known Issues (Opportunities)](https://github.com/ben5459/Constellation/wiki/Known-Issues-(Opportunities))
+
+[Contributing](https://github.com/ben5459/Constellation/wiki/Contributing)
 
 Have questions? Building your own? [Join the Discord!](https://discord.gg/gNYk25Sq)
