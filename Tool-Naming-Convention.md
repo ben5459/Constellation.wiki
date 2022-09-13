@@ -1,5 +1,3 @@
-### Since tools 0-9 include virtual tools, our physical extruders will start at 10. Drop the first digit (example: 10 -> 0, 11-> 1, 12-> 2)
-
 
 ***
 
@@ -7,7 +5,7 @@
 # Tools:
 
 ## **0-9** Virtual
-
+This is for ERCF colors
 
 ***
 
@@ -23,4 +21,14 @@
 
 
 ## **20-29** 
+
+
+This is for non-extrusion based tools
+***
+
+### Since tools 0-9 include virtual tools, our physical extruders will start at 10. 
+
+
+### To determine the extruder number, drop the first digit (example: 10 -> 0, 11-> 1, 12-> 2)
+
 
