@@ -99,4 +99,4 @@ I've never tried using a github wiki before, let's see how this goes.....
 
 [Contributing](https://github.com/ben5459/Constellation/wiki/Contributing)
 
-Have questions? Building your own? [Join the Discord!](https://discord.gg/gNYk25Sq)
+Have questions? Building your own? [Join the Discord!](https://discord.gg/9UcAuQNQDU)
