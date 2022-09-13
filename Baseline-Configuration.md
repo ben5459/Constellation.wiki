@@ -5,10 +5,10 @@
 [Z Calibration](https://github.com/protoloft/klipper_z_calibration)
 
 
-Led_effect
+[Led_effect](https://github.com/julianschill/klipper-led_effect)
 
 
-Kiauh
+[Kiauh](https://github.com/th33xitus/kiauh)
 
 
-KlipperScreen
+[KlipperScreen](https://github.com/jordanruthe/KlipperScreen)
