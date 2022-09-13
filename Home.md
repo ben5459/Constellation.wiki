@@ -25,6 +25,7 @@ I've never tried using a github wiki before, let's see how this goes.....
 
 ## Sourcing 
 [Sourcing](https://github.com/ben5459/Constellation/wiki/Sourcing)
+
 [BOM](https://github.com/ben5459/Constellation/wiki/BOM)
 
 ## Building:
@@ -37,6 +38,7 @@ I've never tried using a github wiki before, let's see how this goes.....
 #### Assembly:
 - Hardware
 - Electronics
+
 [Frame Wiring](https://github.com/ben5459/Constellation/wiki/Frame-Wiring)
 </p>
 </details>
