@@ -5,6 +5,8 @@ I've never tried using a github wiki before, let's see how this goes.....
 ## Background:
 [Background Information](https://github.com/ben5459/Constellation/wiki/Background-Information)
 
+[Project Naming](https://github.com/ben5459/Constellation/wiki/Project-Naming)
+
 [Design-Choices](https://github.com/ben5459/Constellation/wiki/Design-Choices)
 
 [Cost Analysis](https://github.com/ben5459/Constellation/wiki/Cost-Analysis)
