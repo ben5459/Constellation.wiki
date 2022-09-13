@@ -20,4 +20,4 @@
 
 
 ***
-Vendors are listed alphabetically by region (not by preference). 
+Note: Vendors are listed alphabetically by region (not by preference). 
