@@ -25,6 +25,24 @@ Probing G38.2 finished with result 1 at (109.425,341.0,4.0)
 
 Enter the resolution of a single step into the box labeled "M" (1 is a safe place to start) 
 
+
+
+## Completed T10 worksheet should look like this:
+![image](https://user-images.githubusercontent.com/104525636/189951021-0630bca6-3c6d-4bdc-843d-67bf69da8598.png)
+
+## Completed T11 worksheet should look like this:
+![image](https://user-images.githubusercontent.com/104525636/189951083-52b763a9-6572-471d-86e4-ef076115564e.png)
+
+## Calculating your offsets:
+
+![image](https://user-images.githubusercontent.com/104525636/189951236-3da487f9-6b35-4cab-b96a-4038bc811ada.png)
+
+
+
+
+
+
+
 ----------
 
 FIND CONTACT 
