@@ -6,3 +6,6 @@
 - Sound engineering theory supported by empirical testing <br />
  </p>
 </details>
+
+## Project Goals 
+
